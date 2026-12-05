@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10131c" />
+    <title>Blue Mini Demo</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <div class="mark" aria-hidden="true">B</div>
+      <p class="eyebrow">A tiny HTML + CSS + JS demo</p>
+      <h1>Say hello to Blue</h1>
+      <p class="description">Type your name and let this little page greet you.</p>
+      <form id="greeting-form">
+        <label for="name">Your name</label>
+        <div class="controls">
+          <input id="name" name="name" autocomplete="name" maxlength="40" placeholder="e.g. Alex" />
+          <button type="submit">Say hello</button>
+        </div>
+      </form>
+      <p id="greeting" class="greeting" aria-live="polite">Your greeting will appear here.</p>
+      <footer>Built with plain HTML, CSS, and JavaScript.</footer>
+    </main>
+  </body>
+</html>
